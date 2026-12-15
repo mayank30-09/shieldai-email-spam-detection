@@ -1,0 +1,67 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Datasets (> 100MB GitHub limit)
+data/raw/emails.csv
+data/raw/*.zip
+data/raw/*.tar.gz
+data/raw/*.rar
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Training Logs & CatBoost Artifacts
+catboost_info/
+*/catboost_info/*
+*.log
+
+# Pytest / Test Outputs
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+# Dependencies and generated files
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+*.log
+# Local databases and runtime state
+*.db
+*.db-*
+*.sqlite*

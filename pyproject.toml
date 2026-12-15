@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-spam-detection"
+version = "1.0.0"
+description = "Production-grade Email Spam & Phishing Detection NLP System powered by CatBoost, TF-IDF, and Stylometric NLP heuristics."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Machine Learning Engineering Team" }
+]
+keywords = [
+    "nlp",
+    "spam-detection",
+    "phishing-detection",
+    "catboost",
+    "scikit-learn",
+    "feature-engineering",
+    "text-classification",
+    "streamlit"
+]
+dependencies = [
+    "catboost>=1.2.0",
+    "scikit-learn>=1.3.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "nltk>=3.8.0",
+    "joblib>=1.3.0",
+    "streamlit>=1.28.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+filterwarnings = [
+    "ignore::DeprecationWarning:joblib.*",
+    "ignore::UserWarning:sklearn.*",
+]
+
+[tool.pyright]
+include = [".", "src", "app", "tests"]
+extraPaths = [".", "src"]
